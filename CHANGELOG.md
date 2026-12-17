@@ -10,6 +10,10 @@ promising otherwise until 1.0.
 
 ## [Unreleased]
 
+### Fixed
+
+- Preserve the third-party checker exit code through checkout cleanup on Windows CI; a failed check can no longer report success.
+
 ### Security
 
 - Patch the Vite development dependency tree for GHSA-p4f5-76q4-ffq7; dev-server only; the published package is unchanged.
